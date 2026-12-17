@@ -16,12 +16,12 @@ export const timelineData: TimelineItemProps[] = [
     logoUrl: "/future.svg",
   },
   {
-    date: "Jan – Apr 2026",
-    title: "Full Stack Developer (Intern)",
-    subtitle: "Graphura India Private Limited",
+    date: "July - Dec 2026",
+    title: "Intern",
+    subtitle: "CFEES, DRDO",
     description:
-      "Specialising in efficient and resourceful deployement of projects and contributed to many of the major projects, which was released to the clients. It gave me a much real life experience of how to handle clients.",
-    logoUrl: "/graphura.png",
+      "Developed an ESP32-S3-based fire detection and mitigation prototype for electrical enclosures, integrating thermal, gas, and flame sensors, cellular alerts, and an OLED monitoring interface.",
+    logoUrl: "/drdo-logo.svg",
   },
   {
     date: "Jul – Oct 2025",

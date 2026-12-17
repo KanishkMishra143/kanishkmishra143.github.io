@@ -1,6 +1,6 @@
 # Kanishk Kumar Mishra's Portfolio
 
-Welcome to the source code for my personal portfolio. This project showcases my skills, experience, and projects as a DevOps Engineer with a deep passion for Linux, automation, and the world of Free and Open-Source Software (FOSS).
+Welcome to the source code for my personal portfolio. This project showcases my work in embedded systems, backend development, Linux, and infrastructure automation.
 
 **[View the live portfolio here!](https://kanishkmishra143.github.io/portfolio/)**
 
@@ -22,9 +22,10 @@ setup.bat
 
 ## About Me
 
-I am a 21-year-old DevOps Engineer based in New Delhi, India. I thrive on solving complex problems, optimizing systems for performance, and creating efficient, scalable infrastructure for modern web applications. My experience has taught me to be adaptable and resourceful, and I have a strong background in the Python ecosystem, backend development, and various DevOps practices.
+I am a 22-year-old Electronics and Communication Engineering student based in New Delhi, India. My work spans embedded systems and electronics, Python backend development, and infrastructure automation. At CFEES, DRDO, I am developing an embedded fire detection and mitigation prototype.
 
 ### Key Skill Areas
+*   **Embedded Systems & Electronics:** ESP32, firmware, KiCad, sensor integration, I²C, UART, power management
 *   **DevOps & Automation:** Git, Agile, Microservices, CI/CD with GitHub Actions
 *   **Backend Development:** Python (Django, Flask), Node.js, REST APIs
 *   **Databases:** PostgreSQL, SQLite

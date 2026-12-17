@@ -21,17 +21,17 @@ const Header = () => {
           Kanishk Kumar Mishra
         </h1>
         <h2 className="mt-3 text-lg font-medium tracking-tight text-slate-200 sm:text-xl">
-          DevOps Engineer
+          Electronics & Communication Engineer | Embedded Systems | DevOps
         </h2>
         <div className="mt-4">
-          <p className="text-sm text-slate-400">21 Years old</p>
+          <p className="text-sm text-slate-400">22 years old</p>
           <div className="mt-2 flex items-center gap-1 text-sm text-slate-400">
             <MapPin className="h-4 w-4" />
             <span>New Delhi, India</span>
           </div>
         </div>
         <p className="mt-4 max-w-xs leading-normal text-slate-400">
-          I build and maintain the infrastructure that powers modern web applications.
+          I build embedded systems, backend services, and automated infrastructure.
         </p>
         <nav className="nav hidden lg:block" aria-label="In-page jump links">
           <ul className="mt-16 w-max">

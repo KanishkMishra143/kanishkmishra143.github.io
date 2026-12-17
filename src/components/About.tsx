@@ -7,7 +7,10 @@ const About = () => {
         About Me
       </h2>
       <p className="leading-relaxed text-slate-400">
-        I&apos;m a 21-year-old DevOps Engineer with a passion for Linux, scripting, and automation. My experience in startup environments has taught me to be adaptable and resourceful, with a strong focus on creating efficient and scalable systems. I thrive on solving complex problems and enjoy delving into system-level customization to optimize for performance and productivity.
+        I&apos;m a 22-year-old Electronics and Communication Engineering student working across embedded systems, backend development, and infrastructure automation. At CFEES, DRDO, I&apos;m developing FireSense, an embedded fire detection and mitigation prototype, bringing together sensors, firmware, electronics design, and cellular communication.
+      </p>
+      <p className="mt-4 leading-relaxed text-slate-400">
+        Previously, I led a 14-member team at UpToSkills while building Python data pipelines and backend APIs. I enjoy working with Linux and open-source software, from building self-hosted infrastructure to debugging hardware and creating practical tools.
       </p>
       <div className="mt-6">
         <h3 className="text-lg font-semibold text-slate-300">Interests & Hobbies</h3>

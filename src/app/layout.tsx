@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Kanishk Kumar Mishra | DevOps Engineer",
-  description: "The portfolio of Kanishk Kumar Mishra, a DevOps Engineer specializing in Linux, automation, and web infrastructure.",
+  title: "Kanishk Kumar Mishra | Embedded Systems & DevOps",
+  description: "The portfolio of Kanishk Kumar Mishra, featuring embedded systems, backend development, Linux, and infrastructure automation.",
 };
 
 export default function RootLayout({
