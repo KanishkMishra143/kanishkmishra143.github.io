@@ -14,6 +14,42 @@ export const projectsData: Project[] = [
         url: "https://auto-deploy.tech", 
     },
     {
+        name: "FireSense – Embedded Smart Fire Mitigation System",
+        description: "Developed an ESP32-S3-based embedded fire detection and mitigation prototype for electrical enclosures during my internship at CFEES, DRDO. Integrated thermal, gas, and infrared flame sensors with staged mitigation logic, cellular alerts, an OLED-based monitoring interface, and custom power management circuitry.",
+        tags: [
+            'Embedded Systems',
+            'ESP32-S3',
+            'C++',
+            'IoT',
+            'KiCad',
+            'Sensor Integration',
+            'I2C',
+            'UART',
+            'GSM/LTE',
+            'Power Electronics',
+            'Firmware Development'
+        ],
+        url: "", // TODO: Add FireSense landing page URL
+    },
+    {
+        name: "BHMS – IoT-Based Smart Bridge Health Monitoring System",
+        description: "Developed an ESP32-based structural health monitoring prototype for real-time load and vibration measurement. Integrated a load cell with the HX711 ADC and an ADXL345 accelerometer. Implemented moving-average filtering, RMS and peak acceleration analysis, and an LCD-based monitoring interface.",
+        tags: [
+            'Embedded Systems',
+            'ESP32',
+            'C++',
+            'IoT',
+            'Structural Health Monitoring',
+            'Signal Processing',
+            'HX711',
+            'ADXL345',
+            'I2C',
+            'Data Acquisition',
+            'Instrumentation'
+        ],
+        url: "", // TODO: Add BHMS landing page URL
+    },
+    {
         name: "NotionSafe – Your Notion, Offline & Secure.",
         description: "Built a cross-platform desktop app that creates versioned local backups of your Notion workspaces. Simple, automatic, and secure.",
         tags: ['Windows','Linux','Python', 'CLI', 'GUI', 'GTK','QT', 'Notion API'],
