@@ -35,7 +35,8 @@ export const projectsData: Project[] = [
         url: "", // TODO: Add FireSense landing page URL
     },
     {
-        name: "BHMS – IoT-Based Smart Bridge Health Monitoring System",
+        name: "BridgeGuard – IoT-Based Smart Bridge Health Monitoring System",
+        category: 'hardware',
         description: "Developed an ESP32-based structural health monitoring prototype for real-time load and vibration measurement. Integrated a load cell with the HX711 ADC and an ADXL345 accelerometer. Implemented moving-average filtering, RMS and peak acceleration analysis, and an LCD-based monitoring interface.",
         tags: [
             'Embedded Systems',
